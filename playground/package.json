@@ -11,6 +11,9 @@
   },
   "dependencies": {
     "dionysus": "file:../dionysus-0.1.0.tgz",
+    "postcss": "^8.5.35",
+    "postcss-cli": "^12.0.0",
+    "postcss-import": "^17.0.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

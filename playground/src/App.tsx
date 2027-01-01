@@ -1,4 +1,4 @@
-import { dionysus, thyrsus as th } from 'dionysus';
+import { dionysus , thyrsus as th } from 'dionysus';
 
 function App() {
 
