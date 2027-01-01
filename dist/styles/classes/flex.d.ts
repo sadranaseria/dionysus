@@ -1,2 +1,5 @@
-export declare const flex: () => import("../interfaces.js").Utility;
+export declare const flex: () => {
+    className: string;
+    style: string;
+};
 //# sourceMappingURL=flex.d.ts.map

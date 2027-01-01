@@ -1,3 +1,6 @@
-import { type Utility } from "./interfaces.js";
-export declare function rule(name: string, style: string): Utility;
+export declare const utilities: Map<string, string>;
+export declare function rule(name: string, style: string): {
+    className: string;
+    style: string;
+};
 //# sourceMappingURL=rule.d.ts.map
