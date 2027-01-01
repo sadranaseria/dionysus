@@ -1,22 +1,33 @@
 {
   "name": "dionysus",
-  "version": "1.0.0",
-  "description": "",
-  "license": "ISC",
-  "author": "",
-  "type": "commonjs",
-  "main": "index.js",
+  "version": "0.1.0",
+  "description": "A CSS-in-JS styling engine",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc -p tsconfig.build.json",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@babel/parser": "^8.1.9",
+    "@babel/traverse": "^8.1.8",
+    "@babel/types": "^8.1.8",
+    "fast-glob": "^3.3.3"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "tsx": "^4.23.18",
     "typescript": "^7.1.2"
-  },
-  "dependencies": {
-    "@babel/parser": "^8.1.9",
-    "@babel/types": "^8.1.8",
-    "fast-glob": "^3.3.3"
   }
 }

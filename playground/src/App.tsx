@@ -1,5 +1,4 @@
-import { def } from '../../src/styles/define';
-import * as th from '../../src/styles/thyrsus';
+import { dionysus, thyrsus as th } from 'dionysus';
 
 function App() {
 
@@ -10,7 +9,7 @@ function App() {
   )
 }
 
-const styles = def({
+const styles = dionysus.def({
   wrapper: [
     th.flex(),
   ],

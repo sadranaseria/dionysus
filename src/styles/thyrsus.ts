@@ -1,3 +1,3 @@
-import { flex } from './classes/flex';
+import { flex } from './classes/flex.js';
 
 export { flex };

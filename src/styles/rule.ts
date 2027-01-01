@@ -1,4 +1,4 @@
-import { Utility } from "./interfaces";
+import { type Utility } from "./interfaces.js";
 
 const className = new Map<string, string>();
 

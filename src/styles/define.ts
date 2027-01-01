@@ -1,4 +1,4 @@
-import { Utility } from "./interfaces";
+import { type Utility } from "./interfaces.js";
 
 export function def(classes: Record<string, Utility[]>) {
   const result: Record<string, string> = {};
