@@ -18,7 +18,7 @@
     "dionysus": "./dist/cli/index.js"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.build.json",
+    "build": "tsc -p tsconfig.build.json && node dist/cli/index.js",
     "prepack": "npm run build"
   },
   "dependencies": {

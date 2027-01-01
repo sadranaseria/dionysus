@@ -1,8 +1,6 @@
-@import './styles.css';
+@import '../src//public/styles.css';
 
 body {
-  min-height: 100vh;
-  min-width: 100vw;
   background-color: #000;
   color: #fff;
 }

@@ -1,12 +1,19 @@
 import fs from "node:fs";
 import path from "node:path";
 
-export function generateCSS(utilities: Map<string, string>) {
+export function generateCSS(
+  utilities: Map<string, string>,
+  outputDir: string,
+) {
   const css = [...utilities.entries()]
-    .map(([name, style]) => `.${name} {\n  ${style};\n}`)
-    .join("\n\n");
+    .map(([name, style]) => `.${name} { ${style} }`)
+    .join("\n");
 
-  const outputPath = path.resolve(process.cwd(), "src/styles.css");
+  fs.mkdirSync(outputDir, { recursive: true });
 
-  fs.writeFileSync(outputPath, css, "utf8");
+  const outputPath = path.join(outputDir, "styles.css");
+
+  fs.writeFileSync(outputPath, css);
+
+  console.log("Dionysus CSS generated:", outputPath);
 }
