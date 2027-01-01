@@ -10,7 +10,11 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
+    "@types/node": "^26.6.12",
     "tsx": "^4.23.18",
     "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "fast-glob": "^3.3.3"
   }
 }
