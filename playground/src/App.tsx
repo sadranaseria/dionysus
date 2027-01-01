@@ -4,7 +4,7 @@ function App() {
 
   return (
     <div className={styles.wrapper}>
-      Hello World!
+      <p>Hello World!</p>
       <p>OMG!</p>
     </div>
   )

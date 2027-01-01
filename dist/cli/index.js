@@ -3,7 +3,7 @@ import { generateCSS } from "../styles/generator.js";
 import { rule, utilities } from "../styles/rule.js";
 function main() {
     rule("flex", "display: flex");
-    const outputDir = path.resolve(process.cwd(), "../../playground/src/public");
+    const outputDir = path.resolve(process.cwd(), "dist");
     generateCSS(utilities, outputDir);
 }
 main();

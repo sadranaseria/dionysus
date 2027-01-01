@@ -7,7 +7,7 @@ function main() {
 
   const outputDir = path.resolve(
     process.cwd(),
-    "../../playground/src/public",
+    "dist",
   );
 
   generateCSS(utilities, outputDir);
