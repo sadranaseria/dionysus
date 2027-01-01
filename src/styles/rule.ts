@@ -1,7 +1,12 @@
-const className = new Map();
+import { Utility } from "./interfaces";
 
-export function rule(name: string, style: string) {
+const className = new Map<string, string>();
+
+export function rule(name: string, style: string): Utility {
   className.set(name, style);
 
-  return className;
+  return {
+    className: name,
+    style,
+  };
 }

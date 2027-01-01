@@ -1,7 +1,4 @@
-interface Utility {
-  className: string; // flex
-  css: string; // display : flex
-}
+import { Utility } from "./interfaces";
 
 export function def(classes: Record<string, Utility[]>) {
   const result: Record<string, string> = {};
