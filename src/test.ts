@@ -1,24 +1,23 @@
-import { def } from "./styles/define";
-import * as t from '../src/styles/thyrsus';
-import { findSourseFiles } from "./scanner/files";
-
-const styles = def({
-  wrapper: [
-    t.flex(),
-  ],
-});
-
-console.log(styles.wrapper);
-
+import { findSourceFiles } from "./scanner/files";
+import { parseSource } from "./scanner/parser";
+import fs from 'node:fs/promises';
 
 async function main() {
-  const definitions = await findSourseFiles(process.cwd());
+  const files = await findSourceFiles(process.cwd());
 
-  console.log('Found definitions:', definitions.length);
+  for (const file of files) {
+    const source = await fs.readFile(file, 'utf8');
 
-  console.dir(definitions, {
-    depth: null,
-  });
+    const ast = parseSource(source);
+
+    console.log(`ast : ${ast}`);
+
+    console.log(`File: ${file}`);
+
+    console.dir(files, {
+      depth: null,
+    });
+  }
 }
 
 main();

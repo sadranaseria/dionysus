@@ -1,6 +1,6 @@
 import fg from 'fast-glob';
 
-export async function findSourseFiles(cwd: string) {
+export async function findSourceFiles(cwd: string) {
   return fg('**/*.{ts,tsx,js,jsx}', {
     cwd,
     absolute: true,
